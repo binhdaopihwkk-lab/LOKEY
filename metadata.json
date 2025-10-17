@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Copy of Lokey",
+  "description": "A modern social media platform where users can share posts, videos, chat with friends, and discover places. Features include a dynamic feed, short-form video reels, real-time messaging, location check-ins, and business pages.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

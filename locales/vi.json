@@ -1,0 +1,394 @@
+{
+  "sidebar": {
+    "home": "Trang chủ",
+    "explore": "Khám phá",
+    "reels": "Reels",
+    "messages": "Tin nhắn",
+    "profile": "Hồ sơ",
+    "dashboard": "Bảng điều khiển",
+    "settings": "Cài đặt",
+    "admin": "Quản trị",
+    "logout": "Đăng xuất"
+  },
+  "header": {
+    "notifications": "Thông báo",
+    "viewAll": "Xem tất cả",
+    "mobile": {
+      "search": "Tìm kiếm",
+      "messages": "Tin nhắn",
+      "notifications": "Thông báo",
+      "favorites": "Yêu thích",
+      "settings": "Cài đặt",
+      "profile": "Hồ sơ",
+      "adminPanel": "Bảng quản trị"
+    },
+    "explorePlaceholder": "Khám phá trên Lokey..."
+  },
+  "signInToYourAccount": "Đăng nhập vào tài khoản của bạn",
+  "username": "Tên người dùng",
+  "password": "Mật khẩu",
+  "forgotPassword": "Quên mật khẩu?",
+  "signIn": "Đăng nhập",
+  "or": "HOẶC",
+  "continueWithGoogle": "Tiếp tục với Google",
+  "continueWithApple": "Tiếp tục với Apple",
+  "dontHaveAnAccount": "Chưa có tài khoản?",
+  "signUp": "Đăng ký",
+  "createAccount": "Tạo tài khoản",
+  "joinLokeyCommunity": "Tham gia cộng đồng Lokey ngay hôm nay!",
+  "fullName": "Họ và tên",
+  "confirmPassword": "Xác nhận mật khẩu",
+  "alreadyHaveAnAccount": "Đã có tài khoản?",
+  "error": {
+    "invalidCredentials": "Tên người dùng hoặc mật khẩu không hợp lệ.",
+    "usernameTaken": "Tên người dùng này đã được sử dụng.",
+    "passwordMismatch": "Mật khẩu không khớp.",
+    "passwordTooShort": "Mật khẩu phải có ít nhất 6 ký tự",
+    "unknown": "Đã xảy ra lỗi không xác định."
+  },
+  "postCard": {
+    "share": "Chia sẻ",
+    "shareTitle": "Xem bài viết này của {name}"
+  },
+  "createPost": {
+    "placeholder": "Bạn đang nghĩ gì, {name}?",
+    "aiKeywordsPlaceholder": "Nhập từ khóa: vd, 'cà phê buổi sáng'",
+    "generate": "Tạo",
+    "generateWithAI": "Tạo với AI",
+    "photoVideo": "Ảnh/Video",
+    "post": "Đăng"
+  },
+  "home": {
+    "endOfFeed": "Bạn đã xem hết bài viết!"
+  },
+  "story": {
+    "yourStory": "Tin của bạn"
+  },
+  "reels": {
+    "originalAudio": "Âm thanh gốc"
+  },
+  "comments": {
+    "title": "Bình luận",
+    "noComments": "Chưa có bình luận nào. Hãy là người đầu tiên!",
+    "addCommentPlaceholder": "Thêm bình luận..."
+  },
+  "explore": {
+    "title": "Khám phá",
+    "discoverPlaceholder": "Khám phá người sáng tạo, địa điểm, xu hướng...",
+    "tabs": {
+      "trending": "Thịnh hành",
+      "videos": "Video",
+      "locations": "Địa điểm",
+      "people": "Mọi người"
+    },
+    "filters": {
+      "mostLiked": "Nhiều lượt thích",
+      "newest": "Mới nhất",
+      "images": "Hình ảnh",
+      "videos": "Video"
+    },
+    "trendingPosts": "Bài viết thịnh hành",
+    "discoverPopular": "Khám phá nội dung phổ biến",
+    "trendingHashtags": "Hashtag thịnh hành",
+    "popularThisWeek": "Phổ biến trong tuần này",
+    "followHashtag": "Theo dõi #{tag}",
+    "comingSoonTitle": "{tab} Sắp ra mắt!",
+    "comingSoonDescription": "Tính năng này đang được phát triển. Vui lòng quay lại sau!"
+  },
+  "messages": {
+    "title": "Tin nhắn",
+    "newMessage": "Tin nhắn mới",
+    "searchPlaceholder": "Tìm kiếm cuộc trò chuyện..."
+  },
+  "chat": {
+    "activeNow": "Đang hoạt động",
+    "typeMessagePlaceholder": "Nhập tin nhắn...",
+    "aiSuggestion": "Gợi ý AI",
+    "generatingReply": "Đang tạo trả lời..."
+  },
+  "profile": {
+    "userNotFound": "Không tìm thấy người dùng.",
+    "posts": "Bài viết",
+    "followers": "Người theo dõi",
+    "following": "Đang theo dõi",
+    "checkIns": "Check-in",
+    "editProfile": "Chỉnh sửa hồ sơ",
+    "business": {
+      "dashboard": "Bảng điều khiển doanh nghiệp"
+    },
+    "follow": "Theo dõi",
+    "message": "Nhắn tin",
+    "tabs": {
+      "posts": "Bài viết",
+      "trends": "Xu hướng",
+      "events": "Sự kiện",
+      "saved": "Đã lưu"
+    },
+    "noPostsYet": {
+      "own": "Bạn chưa chia sẻ bài viết nào.",
+      "other": "{name} chưa chia sẻ bài viết nào."
+    },
+    "noSavedPosts": "Bạn chưa lưu bài viết nào."
+  },
+  "editProfile": {
+    "title": "Chỉnh sửa hồ sơ",
+    "save": "Lưu thay đổi",
+    "error": {
+      "notEmpty": "Tên hiển thị và Tên người dùng không được để trống."
+    },
+    "tabs": {
+      "basic": "Thông tin cơ bản",
+      "contact": "Liên hệ",
+      "privacy": "Quyền riêng tư"
+    },
+    "pictures": {
+      "title": "Ảnh hồ sơ",
+      "avatar": "Ảnh đại diện",
+      "upload": "Tải lên",
+      "remove": "Xóa"
+    },
+    "basicInfo": {
+      "title": "Thông tin cơ bản",
+      "displayNameLabel": "Tên hiển thị",
+      "usernameLabel": "Tên người dùng",
+      "bioLabel": "Tiểu sử",
+      "bioPlaceholder": "Kể cho mọi người một chút về bạn...",
+      "charCount": "{count} / 150 ký tự",
+      "locationLabel": "Vị trí",
+      "websiteLabel": "Trang web"
+    }
+  },
+  "businessPage": {
+    "notFound": "Không tìm thấy doanh nghiệp.",
+    "latestPosts": "Bài viết mới nhất"
+  },
+  "locations": {
+    "mapDiscovery": "Khám phá bản đồ",
+    "searchPlaceholder": "Tìm kiếm địa điểm...",
+    "centerTooltip": "Định vị tôi",
+    "legend": {
+      "title": "Chú thích bản đồ",
+      "yourLocation": "Vị trí của bạn",
+      "business": "Doanh nghiệp / Đã xác minh",
+      "verified": "Bài viết của người dùng đã xác minh",
+      "count": "Tìm thấy {count} địa điểm trên bản đồ."
+    }
+  },
+  "settings": {
+    "title": "Cài đặt",
+    "language": {
+      "select": "Chọn ngôn ngữ",
+      "english": "Tiếng Anh",
+      "vietnamese": "Tiếng Việt",
+      "spanish": "Tiếng Tây Ban Nha"
+    },
+    "section": {
+      "language": "Ngôn ngữ",
+      "account": "Cài đặt tài khoản",
+      "accountType": "Loại tài khoản",
+      "appearance": "Giao diện & Thông báo",
+      "privacy": "Bảo mật & Quyền riêng tư",
+      "about": "Giới thiệu"
+    },
+    "account": {
+      "editProfile": "Chỉnh sửa hồ sơ",
+      "editProfileDesc": "Cập nhật tên, tiểu sử, và nhiều hơn nữa",
+      "changePassword": "Đổi mật khẩu",
+      "changePasswordDesc": "Cập nhật thông tin bảo mật của bạn"
+    },
+    "accountType": {
+      "isBusiness": "Bạn đang có Tài khoản Doanh nghiệp.",
+      "isPending": "Yêu cầu tài khoản doanh nghiệp của bạn đang chờ duyệt.",
+      "switchToBusiness": "Chuyển sang Tài khoản Doanh nghiệp",
+      "switchToBusinessDesc": "Nhận các công cụ để phát triển thương hiệu"
+    },
+    "appearance": {
+      "darkMode": "Chế độ tối",
+      "darkModeDesc": "Giảm mỏi mắt với giao diện tối hơn",
+      "quietMode": "Chế độ im lặng",
+      "quietModeDesc": "Tạm dừng tất cả thông báo"
+    },
+    "privacy": {
+      "blocked": "Tài khoản đã chặn",
+      "blockedDesc": "Quản lý các tài khoản bạn đã chặn",
+      "twoFactor": "Xác thực hai yếu tố",
+      "twoFactorDesc": "Thêm một lớp bảo mật bổ sung"
+    },
+    "about": {
+      "help": "Trung tâm trợ giúp",
+      "helpDesc": "Tìm câu trả lời cho câu hỏi của bạn",
+      "terms": "Điều khoản dịch vụ",
+      "termsDesc": "Đọc nguyên tắc cộng đồng của chúng tôi"
+    },
+    "logout": "Đăng xuất"
+  },
+  "admin": {
+    "title": "Bảng điều khiển quản trị",
+    "confirmDelete": "Bạn có chắc muốn xóa {count} người dùng không?",
+    "selectedCount": "Đã chọn {count}",
+    "tabs": {
+      "userManagement": "Quản lý người dùng",
+      "postManagement": "Quản lý bài viết",
+      "subscriptions": "Đăng ký gói",
+      "settings": "Cài đặt",
+      "allUsers": "Tất cả người dùng",
+      "pendingRequests": "Yêu cầu chờ duyệt",
+      "businessAccounts": "Tài khoản doanh nghiệp",
+      "verifiedUsers": "Người dùng đã xác minh"
+    },
+    "stats": {
+      "totalUsers": "Tổng người dùng",
+      "totalPosts": "Tổng bài viết",
+      "businessAccounts": "Tài khoản doanh nghiệp",
+      "transactionHistory": "Lịch sử giao dịch"
+    },
+    "searchPlaceholder": "Tìm người dùng theo tên hoặc tên người dùng...",
+    "table": {
+      "user": "Người dùng",
+      "status": "Trạng thái",
+      "actions": "Hành động"
+    },
+    "status": {
+      "pending": "Chờ duyệt",
+      "business": "Doanh nghiệp",
+      "personal": "Cá nhân"
+    },
+    "actions": {
+      "verify": "Xác minh",
+      "unverify": "Bỏ xác minh",
+      "delete": "Xóa"
+    },
+    "postManagement": {
+      "searchPlaceholder": "Tìm bài viết theo nội dung hoặc tác giả...",
+      "confirmDelete": "Bạn có chắc muốn xóa {count} bài viết không?",
+      "deleteSelected": "Xóa mục đã chọn",
+      "filter": {
+        "all": "Tất cả loại",
+        "image": "Ảnh",
+        "video": "Video",
+        "allTime": "Mọi lúc",
+        "last7Days": "7 ngày qua",
+        "lastMonth": "30 ngày qua"
+      },
+      "table": {
+        "post": "Bài viết",
+        "author": "Tác giả",
+        "posted": "Đã đăng",
+        "actions": "Hành động"
+      }
+    },
+    "subscriptionManagement": {
+      "title": "Gói đăng ký chờ duyệt",
+      "table": {
+        "plan": "Gói",
+        "transferInfo": "Thông tin chuyển khoản",
+        "requested": "Yêu cầu lúc"
+      },
+      "approve": "Duyệt",
+      "reject": "Từ chối"
+    },
+    "settings": {
+      "plans": {
+        "title": "Gói đăng ký",
+        "name": "Tên gói",
+        "duration": "Thời hạn",
+        "price": "Giá (VND)",
+        "actions": "Hành động",
+        "add": "Thêm gói",
+        "save": "Lưu các gói"
+      },
+      "payment": {
+        "title": "Cấu hình thanh toán",
+        "accountName": "Tên tài khoản",
+        "accountNumber": "Số tài khoản",
+        "bankId": "ID Ngân hàng (vd: 970422)",
+        "save": "Lưu cấu hình"
+      }
+    }
+  },
+  "transactionHistory": {
+    "title": "Lịch sử giao dịch",
+    "stats": {
+      "totalRevenue": "Tổng doanh thu",
+      "totalTransactions": "Tổng giao dịch",
+      "pendingTransactions": "Giao dịch chờ xử lý"
+    },
+    "searchPlaceholder": "Tìm theo người dùng, gói...",
+    "filter": {
+      "all": "Tất cả",
+      "pending": "Chờ xử lý",
+      "approved": "Đã duyệt",
+      "rejected": "Bị từ chối"
+    },
+    "table": {
+      "user": "Người dùng",
+      "plan": "Gói",
+      "amount": "Số tiền",
+      "status": "Trạng thái",
+      "date": "Ngày"
+    },
+    "status": {
+      "approved": "Đã duyệt",
+      "pending": "Chờ xử lý",
+      "rejected": "Bị từ chối"
+    }
+  },
+  "businessDashboard": {
+    "title": "Bảng điều khiển Doanh nghiệp",
+    "welcome": "Chào mừng trở lại, {name}!",
+    "stats": {
+      "followers": "Người theo dõi",
+      "totalLikes": "Tổng lượt thích",
+      "totalComments": "Tổng bình luận",
+      "totalPosts": "Tổng bài viết",
+      "engagementRate": "Tỷ lệ tương tác",
+      "revenue": "Doanh thu"
+    },
+    "tabs": {
+      "overview": "Tổng quan",
+      "posts": "Bài viết",
+      "settings": "Cài đặt"
+    },
+    "recentActivity": "Hoạt động gần đây",
+    "yourPosts": "Bài viết của bạn",
+    "businessSettings": "Cài đặt doanh nghiệp",
+    "comingSoon": "Phân tích chi tiết hơn sắp ra mắt!",
+    "noPosts": "Bạn chưa có bài viết nào."
+  },
+  "upgradeBusiness": {
+    "title": "Nâng cấp tài khoản Doanh nghiệp",
+    "step1": {
+      "title": "Bước 1: Chọn gói của bạn",
+      "subtitle": "Chọn gói phù hợp nhất với nhu cầu của bạn."
+    },
+    "step2": {
+      "title": "Bước 2: Hoàn tất thanh toán",
+      "subtitle": "Vui lòng chuyển khoản chính xác số tiền vào tài khoản dưới đây."
+    },
+    "payment": {
+      "scanQR": "Quét mã QR để chuyển khoản nhanh",
+      "bankName": "Tên ngân hàng",
+      "accountName": "Tên tài khoản",
+      "accountNumber": "Số tài khoản",
+      "amount": "Số tiền",
+      "memoLabel": "Quan trọng: Sử dụng chính xác nội dung chuyển khoản này"
+    },
+    "submit": "Tôi đã thanh toán, gửi để xem xét"
+  },
+  "alert": {
+    "businessRequestSubmitted": "Yêu cầu chuyển sang tài khoản doanh nghiệp của bạn đã được gửi để xem xét."
+  },
+   "call": {
+    "ringing": "Đang gọi...",
+    "end": "Kết thúc",
+    "incoming": "Cuộc gọi video đến...",
+    "accept": "Chấp nhận",
+    "decline": "Từ chối"
+  },
+  "live": {
+    "badge": "TRỰC TIẾP",
+    "commentPlaceholder": "Thêm bình luận...",
+    "send": "Gửi",
+    "liked": "đã thích buổi phát trực tiếp"
+  }
+}

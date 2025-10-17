@@ -1,0 +1,394 @@
+{
+  "sidebar": {
+    "home": "Inicio",
+    "explore": "Explorar",
+    "reels": "Reels",
+    "messages": "Mensajes",
+    "profile": "Perfil",
+    "dashboard": "Panel",
+    "settings": "Ajustes",
+    "admin": "Admin",
+    "logout": "Cerrar sesión"
+  },
+  "header": {
+    "notifications": "Notificaciones",
+    "viewAll": "Ver todas",
+    "mobile": {
+      "search": "Buscar",
+      "messages": "Mensajes",
+      "notifications": "Notificaciones",
+      "favorites": "Favoritos",
+      "settings": "Ajustes",
+      "profile": "Perfil",
+      "adminPanel": "Panel Admin"
+    },
+    "explorePlaceholder": "Explorar en Lokey..."
+  },
+  "signInToYourAccount": "Inicia sesión en tu cuenta",
+  "username": "Nombre de usuario",
+  "password": "Contraseña",
+  "forgotPassword": "¿Olvidaste tu contraseña?",
+  "signIn": "Iniciar sesión",
+  "or": "O",
+  "continueWithGoogle": "Continuar con Google",
+  "continueWithApple": "Continuar con Apple",
+  "dontHaveAnAccount": "¿No tienes una cuenta?",
+  "signUp": "Regístrate",
+  "createAccount": "Crear una cuenta",
+  "joinLokeyCommunity": "¡Únete a la comunidad de Lokey hoy!",
+  "fullName": "Nombre completo",
+  "confirmPassword": "Confirmar contraseña",
+  "alreadyHaveAnAccount": "¿Ya tienes una cuenta?",
+  "error": {
+    "invalidCredentials": "Nombre de usuario o contraseña no válidos.",
+    "usernameTaken": "Este nombre de usuario ya está en uso.",
+    "passwordMismatch": "Las contraseñas no coinciden.",
+    "passwordTooShort": "La contraseña debe tener al menos 6 caracteres",
+    "unknown": "Ocurrió un error desconocido."
+  },
+  "postCard": {
+    "share": "Compartir",
+    "shareTitle": "Mira esta publicación de {name}"
+  },
+  "createPost": {
+    "placeholder": "¿En qué estás pensando, {name}?",
+    "aiKeywordsPlaceholder": "Introduce palabras clave: ej., 'café por la mañana'",
+    "generate": "Generar",
+    "generateWithAI": "Generar con IA",
+    "photoVideo": "Foto/Video",
+    "post": "Publicar"
+  },
+  "home": {
+    "endOfFeed": "¡Has llegado al final!"
+  },
+  "story": {
+    "yourStory": "Tu historia"
+  },
+  "reels": {
+    "originalAudio": "Audio original"
+  },
+  "comments": {
+    "title": "Comentarios",
+    "noComments": "Aún no hay comentarios. ¡Sé el primero en comentar!",
+    "addCommentPlaceholder": "Añadir un comentario..."
+  },
+  "explore": {
+    "title": "Descubrir",
+    "discoverPlaceholder": "Descubre creadores, lugares y tendencias...",
+    "tabs": {
+      "trending": "Tendencias",
+      "videos": "Videos",
+      "locations": "Lugares",
+      "people": "Gente"
+    },
+    "filters": {
+      "mostLiked": "Más gustados",
+      "newest": "Más nuevos",
+      "images": "Imágenes",
+      "videos": "Videos"
+    },
+    "trendingPosts": "Publicaciones en tendencia",
+    "discoverPopular": "Descubre lo que es popular",
+    "trendingHashtags": "Hashtags en tendencia",
+    "popularThisWeek": "Popular esta semana",
+    "followHashtag": "Seguir #{tag}",
+    "comingSoonTitle": "¡{tab} Próximamente!",
+    "comingSoonDescription": "Esta función está en desarrollo. ¡Vuelve más tarde!"
+  },
+  "messages": {
+    "title": "Mensajes",
+    "newMessage": "Nuevo mensaje",
+    "searchPlaceholder": "Buscar conversaciones..."
+  },
+  "chat": {
+    "activeNow": "Activo ahora",
+    "typeMessagePlaceholder": "Escribe un mensaje...",
+    "aiSuggestion": "Sugerencia de IA",
+    "generatingReply": "Generando respuesta..."
+  },
+  "profile": {
+    "userNotFound": "Usuario no encontrado.",
+    "posts": "Publicaciones",
+    "followers": "Seguidores",
+    "following": "Siguiendo",
+    "checkIns": "Check-ins",
+    "editProfile": "Editar perfil",
+    "business": {
+      "dashboard": "Panel de empresa"
+    },
+    "follow": "Seguir",
+    "message": "Mensaje",
+    "tabs": {
+      "posts": "Publicaciones",
+      "trends": "Tendencias",
+      "events": "Eventos",
+      "saved": "Guardado"
+    },
+    "noPostsYet": {
+      "own": "Aún no has compartido ninguna publicación.",
+      "other": "{name} aún no ha compartido ninguna publicación."
+    },
+    "noSavedPosts": "Aún no has guardado ninguna publicación."
+  },
+  "editProfile": {
+    "title": "Editar perfil",
+    "save": "Guardar cambios",
+    "error": {
+      "notEmpty": "El nombre para mostrar y el nombre de usuario no pueden estar vacíos."
+    },
+    "tabs": {
+      "basic": "Información básica",
+      "contact": "Contacto",
+      "privacy": "Privacidad"
+    },
+    "pictures": {
+      "title": "Fotos de perfil",
+      "avatar": "Avatar",
+      "upload": "Subir",
+      "remove": "Eliminar"
+    },
+    "basicInfo": {
+      "title": "Información básica",
+      "displayNameLabel": "Nombre para mostrar",
+      "usernameLabel": "Nombre de usuario",
+      "bioLabel": "Biografía",
+      "bioPlaceholder": "Cuéntale a todos un poco sobre ti...",
+      "charCount": "{count} / 150 caracteres",
+      "locationLabel": "Ubicación",
+      "websiteLabel": "Sitio web"
+    }
+  },
+  "businessPage": {
+    "notFound": "Empresa no encontrada.",
+    "latestPosts": "Últimas publicaciones"
+  },
+  "locations": {
+    "mapDiscovery": "Descubrimiento en mapa",
+    "searchPlaceholder": "Buscar lugares...",
+    "centerTooltip": "Centrar en mí",
+    "legend": {
+      "title": "Leyenda del mapa",
+      "yourLocation": "Tu ubicación",
+      "business": "Empresa / Verificado",
+      "verified": "Publicación de usuario verificado",
+      "count": "{count} lugares encontrados en el mapa."
+    }
+  },
+  "settings": {
+    "title": "Ajustes",
+    "language": {
+      "select": "Seleccionar idioma",
+      "english": "Inglés",
+      "vietnamese": "Vietnamita",
+      "spanish": "Español"
+    },
+    "section": {
+      "language": "Idioma",
+      "account": "Ajustes de la cuenta",
+      "accountType": "Tipo de cuenta",
+      "appearance": "Apariencia y Notificaciones",
+      "privacy": "Privacidad y Seguridad",
+      "about": "Acerca de"
+    },
+    "account": {
+      "editProfile": "Editar perfil",
+      "editProfileDesc": "Actualiza tu nombre, biografía y más",
+      "changePassword": "Cambiar contraseña",
+      "changePasswordDesc": "Actualiza tus credenciales de seguridad"
+    },
+    "accountType": {
+      "isBusiness": "Tienes una cuenta de empresa.",
+      "isPending": "Tu solicitud de cuenta de empresa está pendiente de aprobación.",
+      "switchToBusiness": "Cambiar a cuenta de empresa",
+      "switchToBusinessDesc": "Obtén herramientas para hacer crecer tu marca"
+    },
+    "appearance": {
+      "darkMode": "Modo oscuro",
+      "darkModeDesc": "Reduce la fatiga visual con una interfaz más oscura",
+      "quietMode": "Modo silencioso",
+      "quietModeDesc": "Pausa temporalmente todas las notificaciones"
+    },
+    "privacy": {
+      "blocked": "Cuentas bloqueadas",
+      "blockedDesc": "Administra las cuentas que has bloqueado",
+      "twoFactor": "Autenticación de dos factores",
+      "twoFactorDesc": "Añade una capa extra de seguridad"
+    },
+    "about": {
+      "help": "Centro de ayuda",
+      "helpDesc": "Encuentra respuestas a tus preguntas",
+      "terms": "Términos de servicio",
+      "termsDesc": "Lee nuestras normas de la comunidad"
+    },
+    "logout": "Cerrar sesión"
+  },
+  "admin": {
+    "title": "Panel de Administrador",
+    "confirmDelete": "¿Estás seguro de que quieres eliminar a {count} usuario(s)?",
+    "selectedCount": "{count} seleccionados",
+    "tabs": {
+      "userManagement": "Gestión de Usuarios",
+      "postManagement": "Gestión de Publicaciones",
+      "subscriptions": "Suscripciones",
+      "settings": "Ajustes",
+      "allUsers": "Todos los usuarios",
+      "pendingRequests": "Solicitudes pendientes",
+      "businessAccounts": "Cuentas de empresa",
+      "verifiedUsers": "Usuarios verificados"
+    },
+    "stats": {
+      "totalUsers": "Usuarios totales",
+      "totalPosts": "Publicaciones totales",
+      "businessAccounts": "Cuentas de empresa",
+      "transactionHistory": "Historial de transacciones"
+    },
+    "searchPlaceholder": "Buscar usuarios por nombre o usuario...",
+    "table": {
+      "user": "Usuario",
+      "status": "Estado",
+      "actions": "Acciones"
+    },
+    "status": {
+      "pending": "Pendiente de aprobación",
+      "business": "Empresa",
+      "personal": "Personal"
+    },
+    "actions": {
+      "verify": "Verificar",
+      "unverify": "Quitar verificación",
+      "delete": "Eliminar"
+    },
+    "postManagement": {
+      "searchPlaceholder": "Buscar publicaciones por descripción o autor...",
+      "confirmDelete": "¿Estás seguro de que quieres eliminar {count} publicación(es)?",
+      "deleteSelected": "Eliminar seleccionadas",
+      "filter": {
+        "all": "Todos los tipos",
+        "image": "Imágenes",
+        "video": "Videos",
+        "allTime": "Siempre",
+        "last7Days": "Últimos 7 días",
+        "lastMonth": "Últimos 30 días"
+      },
+      "table": {
+        "post": "Publicación",
+        "author": "Autor",
+        "posted": "Publicado",
+        "actions": "Acciones"
+      }
+    },
+    "subscriptionManagement": {
+      "title": "Suscripciones pendientes",
+      "table": {
+        "plan": "Plan",
+        "transferInfo": "Info de transferencia",
+        "requested": "Solicitado"
+      },
+      "approve": "Aprobar",
+      "reject": "Rechazar"
+    },
+    "settings": {
+      "plans": {
+        "title": "Planes de suscripción",
+        "name": "Nombre del plan",
+        "duration": "Duración",
+        "price": "Precio (VND)",
+        "actions": "Acciones",
+        "add": "Añadir plan",
+        "save": "Guardar planes"
+      },
+      "payment": {
+        "title": "Configuración de pago",
+        "accountName": "Nombre de la cuenta",
+        "accountNumber": "Número de cuenta",
+        "bankId": "ID del banco (ej., 970422)",
+        "save": "Guardar configuración"
+      }
+    }
+  },
+  "transactionHistory": {
+    "title": "Historial de transacciones",
+    "stats": {
+      "totalRevenue": "Ingresos totales",
+      "totalTransactions": "Transacciones totales",
+      "pendingTransactions": "Transacciones pendientes"
+    },
+    "searchPlaceholder": "Buscar por usuario, plan...",
+    "filter": {
+      "all": "Todos",
+      "pending": "Pendiente",
+      "approved": "Aprobado",
+      "rejected": "Rechazado"
+    },
+    "table": {
+      "user": "Usuario",
+      "plan": "Plan",
+      "amount": "Monto",
+      "status": "Estado",
+      "date": "Fecha"
+    },
+    "status": {
+      "approved": "Aprobado",
+      "pending": "Pendiente",
+      "rejected": "Rechazado"
+    }
+  },
+  "businessDashboard": {
+    "title": "Panel de Empresa",
+    "welcome": "¡Bienvenido de nuevo, {name}!",
+    "stats": {
+      "followers": "Seguidores",
+      "totalLikes": "Me gusta totales",
+      "totalComments": "Comentarios totales",
+      "totalPosts": "Publicaciones totales",
+      "engagementRate": "Tasa de interacción",
+      "revenue": "Ingresos"
+    },
+    "tabs": {
+      "overview": "Resumen",
+      "posts": "Publicaciones",
+      "settings": "Ajustes"
+    },
+    "recentActivity": "Actividad reciente",
+    "yourPosts": "Tus publicaciones",
+    "businessSettings": "Ajustes de la empresa",
+    "comingSoon": "¡Más análisis detallados próximamente!",
+    "noPosts": "Aún no has hecho ninguna publicación."
+  },
+  "upgradeBusiness": {
+    "title": "Actualizar a una cuenta de empresa",
+    "step1": {
+      "title": "Paso 1: Elige tu plan",
+      "subtitle": "Selecciona el plan que mejor se adapte a tus necesidades."
+    },
+    "step2": {
+      "title": "Paso 2: Completa tu pago",
+      "subtitle": "Por favor, transfiere la cantidad exacta a la cuenta de abajo."
+    },
+    "payment": {
+      "scanQR": "Escanea el QR para una transferencia rápida",
+      "bankName": "Nombre del banco",
+      "accountName": "Nombre de la cuenta",
+      "accountNumber": "Número de cuenta",
+      "amount": "Cantidad",
+      "memoLabel": "Importante: Usa este memo de transferencia exacto"
+    },
+    "submit": "He pagado, enviar para revisión"
+  },
+  "alert": {
+    "businessRequestSubmitted": "Tu solicitud para cambiar a una cuenta de empresa ha sido enviada para su revisión."
+  },
+  "call": {
+    "ringing": "Llamando...",
+    "end": "Finalizar",
+    "incoming": "Videollamada entrante...",
+    "accept": "Aceptar",
+    "decline": "Rechazar"
+  },
+  "live": {
+    "badge": "EN VIVO",
+    "commentPlaceholder": "Añadir un comentario...",
+    "send": "Enviar",
+    "liked": "le gustó la transmisión"
+  }
+}

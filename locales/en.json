@@ -1,0 +1,380 @@
+{
+  "sidebar": {
+    "home": "Home",
+    "explore": "Explore",
+    "reels": "Reels",
+    "messages": "Messages",
+    "profile": "Profile",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "admin": "Admin",
+    "logout": "Logout"
+  },
+  "signInToYourAccount": "Sign in to your account",
+  "username": "Username",
+  "password": "Password",
+  "forgotPassword": "Forgot Password?",
+  "signIn": "Sign In",
+  "or": "OR",
+  "continueWithGoogle": "Continue with Google",
+  "continueWithApple": "Continue with Apple",
+  "dontHaveAnAccount": "Don't have an account?",
+  "signUp": "Sign Up",
+  "createAccount": "Create an Account",
+  "joinLokeyCommunity": "Join the Lokey community today!",
+  "fullName": "Full Name",
+  "confirmPassword": "Confirm Password",
+  "alreadyHaveAnAccount": "Already have an account?",
+  "error": {
+    "invalidCredentials": "Invalid username or password.",
+    "usernameTaken": "This username is already taken.",
+    "passwordMismatch": "Passwords do not match.",
+    "passwordTooShort": "Password must be at least 6 characters",
+    "unknown": "An unknown error occurred."
+  },
+  "postCard": {
+    "share": "Share",
+    "shareTitle": "Check out this post by {name}"
+  },
+  "createPost": {
+    "placeholder": "What's on your mind, {name}?",
+    "aiKeywordsPlaceholder": "Enter keywords: e.g., 'morning coffee'",
+    "generate": "Generate",
+    "generateWithAI": "Generate with AI",
+    "photoVideo": "Photo/Video",
+    "post": "Post"
+  },
+  "home": {
+    "endOfFeed": "You've reached the end of the feed!"
+  },
+  "story": {
+    "yourStory": "Your Story"
+  },
+  "reels": {
+    "originalAudio": "Original Audio"
+  },
+  "comments": {
+    "title": "Comments",
+    "noComments": "No comments yet. Be the first to comment!",
+    "addCommentPlaceholder": "Add a comment..."
+  },
+  "explore": {
+    "title": "Discover",
+    "discoverPlaceholder": "Discover creators, places, and trends...",
+    "tabs": {
+      "trending": "Trending",
+      "videos": "Videos",
+      "locations": "Locations",
+      "people": "People"
+    },
+    "filters": {
+      "mostLiked": "Most Liked",
+      "newest": "Newest",
+      "images": "Images",
+      "videos": "Videos"
+    },
+    "trendingPosts": "Trending Posts",
+    "discoverPopular": "Discover what's popular",
+    "trendingHashtags": "Trending Hashtags",
+    "popularThisWeek": "Popular this week",
+    "followHashtag": "Follow #{tag}",
+    "comingSoonTitle": "{tab} Coming Soon!",
+    "comingSoonDescription": "This feature is under development. Check back later!"
+  },
+  "messages": {
+    "title": "Messages",
+    "newMessage": "New Message",
+    "searchPlaceholder": "Search conversations..."
+  },
+  "chat": {
+    "activeNow": "Active Now",
+    "typeMessagePlaceholder": "Type a message...",
+    "aiSuggestion": "AI Suggestion",
+    "generatingReply": "Generating reply..."
+  },
+  "profile": {
+    "userNotFound": "User not found.",
+    "posts": "Posts",
+    "followers": "Followers",
+    "following": "Following",
+    "checkIns": "Check-ins",
+    "editProfile": "Edit Profile",
+    "business": {
+      "dashboard": "Business Dashboard"
+    },
+    "follow": "Follow",
+    "message": "Message",
+    "tabs": {
+      "posts": "Posts",
+      "trends": "Trends",
+      "events": "Events",
+      "saved": "Saved"
+    },
+    "noPostsYet": {
+      "own": "You haven't shared any posts yet.",
+      "other": "{name} hasn't shared any posts yet."
+    },
+    "noSavedPosts": "You haven't saved any posts yet."
+  },
+  "editProfile": {
+    "title": "Edit Profile",
+    "save": "Save Changes",
+    "error": {
+      "notEmpty": "Display Name and Username cannot be empty."
+    },
+    "tabs": {
+      "basic": "Basic Info",
+      "contact": "Contact",
+      "privacy": "Privacy"
+    },
+    "pictures": {
+      "title": "Profile Pictures",
+      "avatar": "Avatar",
+      "upload": "Upload",
+      "remove": "Remove"
+    },
+    "basicInfo": {
+      "title": "Basic Information",
+      "displayNameLabel": "Display Name",
+      "usernameLabel": "Username",
+      "bioLabel": "Bio",
+      "bioPlaceholder": "Tell everyone a little about yourself...",
+      "charCount": "{count} / 150 characters",
+      "locationLabel": "Location",
+      "websiteLabel": "Website"
+    }
+  },
+  "businessPage": {
+    "notFound": "Business not found.",
+    "latestPosts": "Latest Posts"
+  },
+  "locations": {
+    "mapDiscovery": "Map Discovery",
+    "searchPlaceholder": "Search for places...",
+    "centerTooltip": "Center on me",
+    "legend": {
+      "title": "Map Legend",
+      "yourLocation": "Your Location",
+      "business": "Business / Verified",
+      "verified": "Verified User Post",
+      "count": "{count} locations found on map."
+    }
+  },
+  "settings": {
+    "title": "Settings",
+    "language": {
+      "select": "Select Language",
+      "english": "English",
+      "vietnamese": "Vietnamese",
+      "spanish": "Spanish"
+    },
+    "section": {
+      "language": "Language",
+      "account": "Account Settings",
+      "accountType": "Account Type",
+      "appearance": "Appearance & Notifications",
+      "privacy": "Privacy & Security",
+      "about": "About"
+    },
+    "account": {
+      "editProfile": "Edit Profile",
+      "editProfileDesc": "Update your name, bio, and more",
+      "changePassword": "Change Password",
+      "changePasswordDesc": "Update your security credentials"
+    },
+    "accountType": {
+      "isBusiness": "You have a Business Account.",
+      "isPending": "Your business account request is pending approval.",
+      "switchToBusiness": "Switch to Business Account",
+      "switchToBusinessDesc": "Get tools to grow your brand"
+    },
+    "appearance": {
+      "darkMode": "Dark Mode",
+      "darkModeDesc": "Reduce eye strain with a darker interface",
+      "quietMode": "Quiet Mode",
+      "quietModeDesc": "Temporarily pause all notifications"
+    },
+    "privacy": {
+      "blocked": "Blocked Accounts",
+      "blockedDesc": "Manage accounts you've blocked",
+      "twoFactor": "Two-Factor Authentication",
+      "twoFactorDesc": "Add an extra layer of security"
+    },
+    "about": {
+      "help": "Help Center",
+      "helpDesc": "Find answers to your questions",
+      "terms": "Terms of Service",
+      "termsDesc": "Read our community guidelines"
+    },
+    "logout": "Log Out"
+  },
+  "admin": {
+    "title": "Admin Panel",
+    "confirmDelete": "Are you sure you want to delete {count} user(s)?",
+    "selectedCount": "{count} selected",
+    "tabs": {
+      "userManagement": "User Management",
+      "postManagement": "Post Management",
+      "subscriptions": "Subscriptions",
+      "settings": "Settings",
+      "allUsers": "All Users",
+      "pendingRequests": "Pending Requests",
+      "businessAccounts": "Business Accounts",
+      "verifiedUsers": "Verified Users"
+    },
+    "stats": {
+      "totalUsers": "Total Users",
+      "totalPosts": "Total Posts",
+      "businessAccounts": "Business Accounts",
+      "transactionHistory": "Transaction History"
+    },
+    "searchPlaceholder": "Search users by name or username...",
+    "table": {
+      "user": "User",
+      "status": "Status",
+      "actions": "Actions"
+    },
+    "status": {
+      "pending": "Pending Approval",
+      "business": "Business",
+      "personal": "Personal"
+    },
+    "actions": {
+      "verify": "Verify",
+      "unverify": "Unverify",
+      "delete": "Delete"
+    },
+    "postManagement": {
+      "searchPlaceholder": "Search posts by caption or author...",
+      "confirmDelete": "Are you sure you want to delete {count} post(s)?",
+      "deleteSelected": "Delete Selected",
+      "filter": {
+        "all": "All Types",
+        "image": "Images",
+        "video": "Videos",
+        "allTime": "All Time",
+        "last7Days": "Last 7 Days",
+        "lastMonth": "Last 30 Days"
+      },
+      "table": {
+        "post": "Post",
+        "author": "Author",
+        "posted": "Posted",
+        "actions": "Actions"
+      }
+    },
+    "subscriptionManagement": {
+      "title": "Pending Subscriptions",
+      "table": {
+        "plan": "Plan",
+        "transferInfo": "Transfer Info",
+        "requested": "Requested"
+      },
+      "approve": "Approve",
+      "reject": "Reject"
+    },
+    "settings": {
+      "plans": {
+        "title": "Subscription Plans",
+        "name": "Plan Name",
+        "duration": "Duration",
+        "price": "Price (VND)",
+        "actions": "Actions",
+        "add": "Add Plan",
+        "save": "Save Plans"
+      },
+      "payment": {
+        "title": "Payment Configuration",
+        "accountName": "Account Name",
+        "accountNumber": "Account Number",
+        "bankId": "Bank ID (e.g., 970422)",
+        "save": "Save Config"
+      }
+    }
+  },
+  "transactionHistory": {
+    "title": "Transaction History",
+    "stats": {
+      "totalRevenue": "Total Revenue",
+      "totalTransactions": "Total Transactions",
+      "pendingTransactions": "Pending Transactions"
+    },
+    "searchPlaceholder": "Search by user, plan...",
+    "filter": {
+      "all": "All",
+      "pending": "Pending",
+      "approved": "Approved",
+      "rejected": "Rejected"
+    },
+    "table": {
+      "user": "User",
+      "plan": "Plan",
+      "amount": "Amount",
+      "status": "Status",
+      "date": "Date"
+    },
+    "status": {
+      "approved": "Approved",
+      "pending": "Pending",
+      "rejected": "Rejected"
+    }
+  },
+  "businessDashboard": {
+    "title": "Business Dashboard",
+    "welcome": "Welcome back, {name}!",
+    "stats": {
+      "followers": "Followers",
+      "totalLikes": "Total Likes",
+      "totalComments": "Total Comments",
+      "totalPosts": "Total Posts",
+      "engagementRate": "Engagement Rate",
+      "revenue": "Revenue"
+    },
+    "tabs": {
+      "overview": "Overview",
+      "posts": "Posts",
+      "settings": "Settings"
+    },
+    "recentActivity": "Recent Activity",
+    "yourPosts": "Your Posts",
+    "businessSettings": "Business Settings",
+    "comingSoon": "More detailed analytics coming soon!",
+    "noPosts": "You have not made any posts yet."
+  },
+  "upgradeBusiness": {
+    "title": "Upgrade to a Business Account",
+    "step1": {
+      "title": "Step 1: Choose Your Plan",
+      "subtitle": "Select the plan that best fits your needs."
+    },
+    "step2": {
+      "title": "Step 2: Complete Your Payment",
+      "subtitle": "Please transfer the exact amount to the account below."
+    },
+    "payment": {
+      "scanQR": "Scan QR for quick transfer",
+      "bankName": "Bank Name",
+      "accountName": "Account Name",
+      "accountNumber": "Account Number",
+      "amount": "Amount",
+      "memoLabel": "Important: Use this exact transfer memo"
+    },
+    "submit": "I have paid, submit for review"
+  },
+  "alert": {
+    "businessRequestSubmitted": "Your request to switch to a business account has been submitted for review."
+  },
+  "call": {
+    "ringing": "Ringing...",
+    "end": "End Call",
+    "incoming": "Incoming Video Call...",
+    "accept": "Accept",
+    "decline": "Decline"
+  },
+  "live": {
+    "badge": "LIVE",
+    "commentPlaceholder": "Add a comment...",
+    "send": "Send",
+    "liked": "liked the stream"
+  }
+}
